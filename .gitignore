@@ -7,3 +7,11 @@ client_secret*.json
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# ResearchLens private outputs
+.env.*
+*token*.json
+credentials*.json
+*.xlsx
+*.pdf
+*.mp4

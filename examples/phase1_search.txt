@@ -1,0 +1,7 @@
+ResearchLens AI — Execute Search
+Research Keywords: LFP battery hydrometallurgy method process
+Research Objective: Identify hydrometallurgical recycling methods for spent LFP batteries, including reaction equations, reagents, operating temperature, reaction time, solid/liquid ratio and recovery yields.
+Search Mode: Full Process
+Excluded Publishers: MDPI
+Number of Papers: 5
+Storage Mode: Local JSON

@@ -1,0 +1,5 @@
+ResearchLens AI — Analyze Papers
+Project: LFP battery hydrometallurgy method process
+Research Objective: Identify recycling methods, reaction equations, reagents, operating temperature, reaction time, solid/liquid ratio and recovery yields.
+Additional Analysis Request: Distinguish reported reactions from derived reactions. Include source PDF filename, page and section/table/figure for each evidence item. Identify the attached paper by its actual title and DOI; disclose if DOI is unavailable.
+Return a downloadable evidence-1.0 Analysis JSON.
