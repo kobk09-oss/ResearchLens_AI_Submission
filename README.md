@@ -268,4 +268,3 @@ Researcher Note 입력 예시:
 ---
 
 작성자: 2025020511 고보경
-[개인정보처리방침](https://kobk09-oss.github.io/ResearchLens_AI_Submission/privacy.html)
