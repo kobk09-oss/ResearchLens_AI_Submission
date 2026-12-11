@@ -48,4 +48,4 @@
 
 이 저장소는 교수님 템플릿 기반 제출본입니다. OAuth Client ID와 승인된 JavaScript Origin은 기존 설정을 유지합니다.
 
-[개인정보처리방침](privacy.html)
+[개인정보처리방침](https://kobk09-oss.github.io/ResearchLens_AI_Submission/privacy.html)
